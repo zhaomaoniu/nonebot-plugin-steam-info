@@ -615,7 +615,7 @@ def draw_game_info(
         fill=(150, 150, 150),
     )
 
-    if completed_achievement_number is None or total_achievement_number is None:
+    if completed_achievement_number is None or not total_achievement_number:
         return bg.crop((0, 0, bg.width, 110))
 
     # 画成就  + 64 + 10
